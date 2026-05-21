@@ -31,7 +31,7 @@ Folgende Scripte sind derzeit verfügbar:
 
 ## Was mache ich nun mit diesem Script?
 
-Grundsätzlich gar nichts. Das läuft jedes Mal im Hintergrund, wenn eine Artikel-Seite des STANDARD aufgerufen oder mit F5 aktualisiert wird. Über das Tampermonkey-Symbol in der Toolbar können Scripte mit einem Klick auf den Namen de- oder aktiviert werden.
+Grundsätzlich gar nichts. Das läuft jedes Mal im Hintergrund, wenn eine Artikel-Seite des STANDARD aufgerufen oder mit ⭮ oder F5 aktualisiert wird. Über das Tampermonkey-Symbol in der Toolbar können Scripte mit einem Klick auf den Namen de- oder aktiviert werden.
 
 Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommentare enthält, kann es beendet werden mit:
 
