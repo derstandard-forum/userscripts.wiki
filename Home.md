@@ -51,15 +51,13 @@ Folgende Scripte sind derzeit verfügbar:
 
 ## Was mache ich nun mit diesem Script?
 
-Grundsätzlich gar nichts. Das läuft jedes Mal im Hintergrund, wenn eine Artikel-Seite des STANDARD aufgerufen oder mit ⭮ oder F5 aktualisiert wird. Über das Tampermonkey-Symbol in der Toolbar können Scripte mit einem Klick auf den Namen de- oder aktiviert werden.
+Grundsätzlich gar nichts. Das läuft jedes Mal im Hintergrund, wenn Du eine Artikel-Seite des STANDARD aufrufst oder mit ⭮ oder F5 aktualisierst. Über das Tampermonkey-Symbol in der Toolbar kannst Du Scripte mit einem Klick auf den Namen de- oder aktivieren.
 
-Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommentare enthält, kann es beendet werden mit:
+Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommentare enthält, kannst Du es beenden mit:
 
 * Klick auf 🗙 in der Toolbar, dort wo sich sonst Aktualisieren (⭮) befindet (meist unmittelbar links des Adressfeldes).
 * Schließen des Browser-Tabs.
 
 
 ***
-Wünsche, Anregungen, Beschwerden etc. kannst Du unter [Issues](https://github.com/derstandard-forum/userscripts/issues) hinterlassen.
-
-
+Wünsche, Anregungen, Beschwerden etc. kannst Du unter [Issues](https://github.com/derstandard-forum/userscripts/issues) hinterlegen.
