@@ -20,6 +20,8 @@ Folgende Scripte sind derzeit verfügbar:
 
   Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, und umgekehrt. Ersteres mit der Option: ☑️ _In Zukunft automatisch_.
 
+  ![Zum Forum springen](https://ibb.co/QWC09Kq)
+
 * _derStandard-Forum - Postings sortieren_
 
   Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ / _Plus_ / _Minus_.
