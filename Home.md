@@ -20,7 +20,9 @@ Folgende Scripte sind derzeit verfügbar:
 
   Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, und umgekehrt. Ersteres mit der Option: ☑️ _In Zukunft automatisch_.
 
-  ![Zum Forum springen](https://ibb.co/QWC09Kq)
+  ![Bild: Zum Forum springen](https://ibb.co/QWC09Kq)
+
+  <img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" />
 
 * _derStandard-Forum - Postings sortieren_
 
@@ -44,9 +46,9 @@ Folgende Scripte sind derzeit verfügbar:
 
 ## Wie komme ich zu einem Script?
 
-  0. Nur im Chrome: In der Toolbar das Puzzleteil (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wiki_puzzle_piece_blank.svg/250px-Wiki_puzzle_piece_blank.svg.png" alt="Puzzleteil" height="16" />) klicken und Tampermonkey anpinnen.
+  0. Nur im Chrome: In der Toolbar das Puzzleteil (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wiki_puzzle_piece_blank.svg/250px-Wiki_puzzle_piece_blank.svg.png" alt="Bild: Puzzleteil" height="16" />) klicken und Tampermonkey anpinnen.
 
-  1. Tampermonkey-Symbol (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tampermonkey_logo.svg/250px-Tampermonkey_logo.svg.png" alt="Tampermonkey-Logo" style="::after{ background-color:white; }" height="16" />) in der Toolbar klicken ➜
+  1. Tampermonkey-Symbol (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tampermonkey_logo.svg/250px-Tampermonkey_logo.svg.png" alt="Bild: Tampermonkey-Logo" style="::after{ background-color:white; }" height="16" />) in der Toolbar klicken ➜
 
      ➜ Dashboard ➜ Utilities ➜ **Import from URL** ➜ _Adresse des gewünschten Scripts von oben eintragen_ ➜ Install ➜ _Userscript Installation_: Install
   2. Tampermonkey-Tab schließen ➜  Fertig.
