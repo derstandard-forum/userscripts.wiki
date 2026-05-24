@@ -10,7 +10,7 @@ Folgende Scripte sind derzeit verfügbar:
 
 ## Was brauche ich für so ein Script?
 
-  1. Ein Gerät, auf dem ein Browser läuft (Nona. :)
+  1. Ein Gerät, auf dem ein Browser läuft. (Nona. :)
 
      Getestet wurden alle Scripte mit der jeweils letzten Version von:
 
@@ -22,9 +22,9 @@ Folgende Scripte sind derzeit verfügbar:
 
 ## Wie komme ich zu einem Script?
 
-  0. Nur im Chrome: In der Toolbar <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wiki_puzzle_piece_blank.svg/250px-Wiki_puzzle_piece_blank.svg.png" alt="Puzzlestück" height="16" /> klicken und Tampermonkey anpinnen.
+  0. Nur im Chrome: In der Toolbar das Puzzleteil (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wiki_puzzle_piece_blank.svg/250px-Wiki_puzzle_piece_blank.svg.png" alt="Puzzleteil" height="16" />) klicken und Tampermonkey anpinnen.
 
-  1. Tampermonkey-Symbol <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tampermonkey_logo.svg/250px-Tampermonkey_logo.svg.png" alt="Tampermonkey Logo" style="background-color:white;" height="16" /> in der Toolbar klicken ➜
+  1. Tampermonkey-Symbol (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tampermonkey_logo.svg/250px-Tampermonkey_logo.svg.png" alt="Tampermonkey-Logo" style="::after{ background-color:white; }" height="16" />) in der Toolbar klicken ➜
 
      ➜ Dashboard ➜ Utilities ➜ **Import from URL** ➜ _Adresse des gewünschten Scripts von oben eintragen_ ➜ Install ➜ _Userscript Installation_: Install
   2. Tampermonkey-Tab schließen ➜  Fertig.
@@ -35,11 +35,11 @@ Grundsätzlich gar nichts. Das läuft jedes Mal im Hintergrund, wenn eine Artike
 
 Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommentare enthält, kann es beendet werden mit:
 
-* Klick auf 🗙 in der Toolbar, dort wo sich sonst Aktualisieren [⭮] befindet (meist unmittelbar links des Adressfeldes).
+* Klick auf 🗙 in der Toolbar, dort wo sich sonst Aktualisieren (⭮) befindet (meist unmittelbar links des Adressfeldes).
 * Schließen des Browser-Tabs.
 
 
 ***
-Wünsche, Anregungen, Beschwerden etc. können unter [Issues](https://github.com/derstandard-forum/userscripts/issues) hinterlassen werden.
+Wünsche, Anregungen, Beschwerden etc. kannst Du unter [Issues](https://github.com/derstandard-forum/userscripts/issues) hinterlassen.
 
 
