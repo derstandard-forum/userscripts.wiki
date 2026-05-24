@@ -4,9 +4,29 @@ Folgende Scripte sind derzeit verfügbar:
 
 * [derStandard-Forum - Alle Seiten und Antworten anzeigen](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
 
-  Zeigt in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
+  Zeige in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
   
   Beachte: Bei Foren mit sehr vielen Kommentaren kann die Ausführung des Scripts einige Zeit dauern und das Navigieren und Editieren auf der Seite währenddessen beeinträchtigt sein!
+
+### In Arbeit
+
+* _derStandard-Forum - Be Smart Read Smart_
+
+  SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
+  
+  ¹ Sehr Mühsam Alle Redaktions-Trolle
+
+* _derStandard-Forum - Sprungelemente_
+
+  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, und umgekehrt. Ersteres mit der Option: ☑️ _In Zukunft automatisch_.
+
+* _derStandard-Forum - Postings sortieren_
+
+  Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ / _Plus_ / _Minus_.
+
+* _derStandard-Forum - Bewertungslisten_
+
+  Zeige zu jedem Beitrag eine Liste an, wer diesen und wie bewertet hat.
 
 ## Was brauche ich für so ein Script?
 
