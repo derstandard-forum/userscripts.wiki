@@ -20,8 +20,8 @@ Folgende Scripte sind derzeit verfügbar:
 
 * _derStandard-Forum - Sprungelemente_
 
-  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, zur Kommentareingabe und jeweils von dort wieder zurück.<br />
-  Für das Springen vom Titel zum Forum [Funktioniert derzeit nur in Firefox!] gibt es die Option: ☑️ _In Zukunft automatisch_.
+  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum oder zur Kommentareingabe und jeweils von dort wieder zurück.<br />
+  Für das Springen zum Forum unmittelbar nach Aufruf einer Seite gibt es die Option: ☑️ _In Zukunft automatisch_ [funktioniert derzeit nur im Firefox!].
 
   ![Bild: Schaltflächen zum Artikel](https://imgur.com/a/EBo3o2Q) (https://imgur.com/a/EBo3o2Q)
   ![Bild: Schaltflächen zum Forum](https://imgur.com/OffwlXU) (https://imgur.com/OffwlXU)
@@ -29,11 +29,11 @@ Folgende Scripte sind derzeit verfügbar:
  
   <!-- img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" / -->
 
-  Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollten alle da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
+  Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollte alles da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
 
 * _derStandard-Forum - Postings sortieren_
 
-  Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ / _Plus_ / _Minus_.
+  Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ oder _Plus_ / _Minus_.
 
 * _derStandard-Forum - Bewertungslisten_
 
