@@ -6,7 +6,7 @@ Folgende Scripte sind derzeit verfügbar:
 
   Zeige in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
   
-  Beachte: Bei Foren mit sehr vielen Kommentaren kann die Ausführung des Scripts einige Zeit dauern und das Navigieren und Editieren auf der Seite währenddessen beeinträchtigt sein!
+  Beachte: Bei Foren mit sehr vielen Kommentaren kann die Ausführung des Scripts einige Zeit dauern und das Navigieren und Editieren auf der Seite währenddessen verlangsamen!
 
 ### In Arbeit
 
