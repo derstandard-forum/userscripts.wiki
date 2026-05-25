@@ -69,4 +69,4 @@ Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommen
 
 
 ***
-Wünsche, Anregungen, Beschwerden etc. kannst Du [unter Issues hinterlegen](https://github.com/derstandard-forum/userscripts/issues).
+Wünsche, Anregungen, Beschwerden etc. kannst Du [unter _Issues_ hinterlegen](https://github.com/derstandard-forum/userscripts/issues).
