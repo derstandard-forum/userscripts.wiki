@@ -12,13 +12,13 @@ Folgende Scripte sind derzeit verfügbar:
 
   &#9989; Du kannst [an einer Umfrage teilnehmen](https://take.quiz-maker.com/results5787611x372144E0-168#tab-1), was von den folgenden bevorzugt implementiert werden soll. 
 
-* _derStandard-Forum - Be Smart Read Smart (BERE)_
+* _derStandard-Artikel - Be Smart Read Smart (BERE)_
 
   SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
   
   ¹ Sehr Mühsam Alle Redaktions-Trolle
 
-* _derStandard-Forum - Sprungelemente (SPE)_
+* _derStandard-Artikel - Sprungelemente einfügen (SPE)_
 
   Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum oder zur Kommentareingabe und jeweils von dort wieder zurück.<br />
   Für das Springen zum Forum unmittelbar nach Aufruf einer Seite gibt es die Option: ☑️ _In Zukunft automatisch_ [funktioniert derzeit nur im Firefox!].
@@ -35,13 +35,13 @@ Folgende Scripte sind derzeit verfügbar:
 
   Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ oder _Plus_ / _Minus_.
 
-* _derStandard-Forum - Bewertungslisten (BELI)_
+* _derStandard-Forum - Bewertungslisten anzeigen (BELI)_
 
   Zeige zu jedem Posting eine Liste an, wer diesen und wie bewertet hat.
 
-* _derStandard-Forum - Text in eigenen Postings suchen (POSU)_
+* _derStandard-Profil - Text in eigenen Postings suchen (POSU)_
 
-  ...
+  Suche in all Deinen Beträgen nach einzelnen oder zusammenhängenden Wörtern.
 
 ## Was brauche ich für so ein Script?
 
