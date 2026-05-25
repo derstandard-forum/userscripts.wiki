@@ -10,6 +10,8 @@ Folgende Scripte sind derzeit verfügbar:
 
 ### In Arbeit
 
+  &#9989; Du kannst [an einer Umfrage teilnehmen](https://take.quiz-maker.com/results5787611x372144E0-168#tab-1), was von den folgenden bevorzugt implementiert werden soll. 
+
 * _derStandard-Forum - Be Smart Read Smart_
 
   SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
@@ -21,9 +23,8 @@ Folgende Scripte sind derzeit verfügbar:
   Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, zur Kommentareingabe und jeweils von dort wieder zurück.<br />
   Für das Springen vom Titel zum Forum gibt es die Option: ☑️ _In Zukunft automatisch_.
 
-  ![Bild: Zum Forum springen](https://ibb.co/QWC09Kq)
-  ![TEST](https://ibb.co/bjXdj20R)
-
+  ![Bild: Schaltflächen für Artikel](https://ibb.co/QWC09Kq)
+ 
   <!-- img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" / -->
 
   Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollten alle da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
