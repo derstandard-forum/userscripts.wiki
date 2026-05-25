@@ -23,7 +23,9 @@ Folgende Scripte sind derzeit verfügbar:
   Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, zur Kommentareingabe und jeweils von dort wieder zurück.<br />
   Für das Springen vom Titel zum Forum gibt es die Option: ☑️ _In Zukunft automatisch_.
 
-  ![Bild: Schaltflächen für Artikel](https://ibb.co/QWC09Kq)
+  ![Bild: Schaltflächen zum Artikel](https://imgur.com/a/EBo3o2Q) (https://imgur.com/a/EBo3o2Q)
+  ![Bild: Schaltflächen zum Forum](https://imgur.com/OffwlXU) (https://imgur.com/OffwlXU)
+  ![Bild: Schaltflächen zur Kommentareingabe](https://imgur.com/M2LusEs) (https://imgur.com/M2LusEs)
  
   <!-- img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" / -->
 
