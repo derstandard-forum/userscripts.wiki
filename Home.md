@@ -18,11 +18,15 @@ Folgende Scripte sind derzeit verfügbar:
 
 * _derStandard-Forum - Sprungelemente_
 
-  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, und umgekehrt. Ersteres mit der Option: ☑️ _In Zukunft automatisch_.
+  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum, zur Kommentareingabe und jeweils von dort wieder zurück.<br />
+  Für das Springen vom Titel zum Forum gibt es die Option: ☑️ _In Zukunft automatisch_.
 
   ![Bild: Zum Forum springen](https://ibb.co/QWC09Kq)
+  ![TEST](https://ibb.co/bjXdj20R)
 
-  <img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" />
+  <!-- img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" / -->
+
+  Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollten alle da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
 
 * _derStandard-Forum - Postings sortieren_
 
