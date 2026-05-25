@@ -37,7 +37,7 @@ Folgende Scripte sind derzeit verfügbar:
 
 * _derStandard-Forum - Bewertungslisten (BELI)_
 
-  Zeige zu jedem Beitrag eine Liste an, wer diesen und wie bewertet hat.
+  Zeige zu jedem Posting eine Liste an, wer diesen und wie bewertet hat.
 
 * _derStandard-Forum - Text in eigenen Postings suchen (POSU)_
 
