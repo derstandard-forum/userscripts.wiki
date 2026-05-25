@@ -37,11 +37,11 @@ Folgende Scripte sind derzeit verfügbar:
 
 * _derStandard-Forum - Bewertungslisten anzeigen (BELI)_
 
-  Zeige zu jedem Posting eine Liste an, wer diesen und wie bewertet hat.
+  Zeige zu jedem Posting eine Liste an, wer dieses und wie bewertet hat.
 
 * _derStandard-Profil - Text in eigenen Postings suchen (POSU)_
 
-  Suche in all Deinen Beträgen nach einzelnen oder zusammenhängenden Wörtern.
+  Suche in allen Deinen Beträgen nach einzelnen oder zusammenhängenden Wörtern.
 
 ## Was brauche ich für so ein Script?
 
