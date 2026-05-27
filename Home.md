@@ -20,8 +20,17 @@ Folgende Scripte sind derzeit verfügbar:
 
 * _derStandard-Artikel - Sprungelemente einfügen (SPE)_
 
-  Springe via Schaltflächen direkt vom Titel eines Artikels zum Forum oder zur Kommentareingabe und jeweils von dort wieder zurück.<br />
-  Für das Springen zum Forum unmittelbar nach Aufruf einer Seite gibt es die Option: ☑️ _In Zukunft automatisch_ [funktioniert derzeit nur im Firefox!].
+  Springe via Schaltflächen direkt von und zu:
+
+  * Titel eines Artikels
+  * Forum (Dazu gibt es die Option: ☑️ _In Zukunft automatisch_ [funktioniert derzeit nur im Firefox!].)
+  * Kommentareingabe
+
+  Weiters:
+
+  * Entferne den `#posting...`-Anker aus der Seitenadresse, um so von der Anzeige eines Threads zur Anzeige aller Threads zu gelangen.<br />
+    Dazu gibt es die Option: ☑️ _Seite danach aktualisieren_  
+
 
   ![Bild: Schaltflächen zum Artikel](https://imgur.com/a/EBo3o2Q) (https://imgur.com/a/EBo3o2Q)
   ![Bild: Schaltflächen zum Forum](https://imgur.com/OffwlXU) (https://imgur.com/OffwlXU)
