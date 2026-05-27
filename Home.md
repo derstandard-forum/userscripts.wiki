@@ -2,7 +2,7 @@
 
 Folgende Scripte sind derzeit verfügbar:
 
-* [derStandard-Forum - Alle Seiten und Antworten anzeigen](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
+* [derStandard-Forum - Klappe auf (KLAU)](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
 
   Zeige in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
   
