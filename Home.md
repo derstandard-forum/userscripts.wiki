@@ -44,6 +44,9 @@ Folgende Scripte sind derzeit verfügbar:
 
   Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ oder _Plus_ / _Minus_.
 
+  | Das Sortieren nach _Plus_ / _Minus_ wurde schon von jemand anderem implementiert. Zu finden [als Fork hier bei mir](https://github.com/derstandard-forum/der-standard-forum-popularity-sorter) oder beim Original: https://github.com/dasuppan/der-standard-forum-popularity-sorter.  |
+  | :- |
+
 * _derStandard-Forum - Bewertungslisten anzeigen (BELI)_
 
   Zeige zu jedem Posting eine Liste an, wer dieses und wie bewertet hat.
