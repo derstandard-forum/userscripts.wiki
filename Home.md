@@ -1,24 +1,34 @@
 # Willkommen im [Wiki](https://de.wikipedia.org/wiki/Wiki) der [Userscripts](https://en.wikipedia.org/wiki/Userscript) für [STANDARD](https://www.derstandard.at/)-Foren!
 
+Möchtest Du Dich erkenntlich zeigen?
+
+<a href="https://www.buymeacoffee.com/Dark_Matters" ><img src="https://img.buymeacoffee.com/button-api/?text=Ja, ich möchte Danke sagen&emoji=❤️&slug=Dark_Matters&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" alt="Ja, ich möchte Danke sagen"/></a>
+
+***
+
 Folgende Scripte sind derzeit verfügbar:
 
-* [derStandard-Forum - Klappe auf (KLAU)](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
+* ### [derStandard-Forum - Klappe auf (KLAU)](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
 
   Zeige in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
   
-  Beachte: Bei Foren mit sehr vielen Kommentaren kann die Ausführung des Scripts einige Zeit dauern und das Navigieren und Editieren auf der Seite währenddessen verlangsamen!
+  Beachte: Bei Foren mit sehr vielen Kommentaren kann die Ausführung dieses Scripts einige Zeit dauern und das Navigieren und Editieren auf der Seite währenddessen verlangsamen!
+
+* ### [derStandard Forum Popularity Sorter](https://raw.githubusercontent.com/dasuppan/der-standard-forum-popularity-sorter/refs/heads/main/der-standard-forum-popularity-sorter.js)
+
+  Bringt die Sortierung nach _Plus_ / _Minus_ in Foren wieder zurück.
 
 ### In Arbeit
 
   &#9989; Du kannst [an einer Umfrage teilnehmen](https://take.quiz-maker.com/results5787611x372144E0-168#tab-1), was von den folgenden bevorzugt implementiert werden soll. 
 
-* _derStandard-Artikel - Be Smart Read Smart (BERE)_
+* ### _derStandard-Artikel - Be Smart Read Smart (BERE)_
 
   SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
   
   ¹ Sehr Mühsam Alle Redaktions-Trolle
 
-* _derStandard-Artikel - Sprungelemente einfügen (SPE)_
+* ### _derStandard-Artikel - Sprungelemente einfügen (SPE)_
 
   Springe via Schaltflächen direkt von und zu:
 
@@ -40,14 +50,14 @@ Folgende Scripte sind derzeit verfügbar:
 
   Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollte alles da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
 
-* _derStandard-Forum - Postings sortieren (POSO)_
+* ### _derStandard-Forum - Postings sortieren (POSO)_
 
   Sortiere alle Postings im Forum nach: _Neueste_ / _Älteste_ oder _Plus_ / _Minus_.
 
-  | Das Sortieren nach _Plus_ / _Minus_ wurde schon von jemand anderem implementiert. Zu finden [als Fork hier bei uns](https://github.com/derstandard-forum/der-standard-forum-popularity-sorter) oder beim Original: https://github.com/dasuppan/der-standard-forum-popularity-sorter.  |
+  | Das Sortieren nach _Plus_ / _Minus_ wurde schon von jemand anderem implementiert. Zu finden im [Fork hier bei uns](https://github.com/derstandard-forum/der-standard-forum-popularity-sorter) oder bei der [Originalquelle](https://raw.githubusercontent.com/dasuppan/der-standard-forum-popularity-sorter/refs/heads/main/der-standard-forum-popularity-sorter.js). |
   | :- |
 
-* _derStandard-Forum - Bewertungslisten anzeigen (BELI)_
+* ### _derStandard-Forum - Bewertungslisten anzeigen (BELI)_
 
   Zeige zu jedem Posting eine Liste an, wer dieses und wie bewertet hat.
 
@@ -87,4 +97,10 @@ Dauert die Ausführung eines Scripts zu lange, weil das Forums sehr viele Kommen
 
 
 ***
+
 Wünsche, Anregungen, Beschwerden etc. kannst Du [unter _Issues_ hinterlegen](https://github.com/derstandard-forum/userscripts/issues).
+
+Möchtest Du Dich erkenntlich zeigen?
+
+<a href="https://www.buymeacoffee.com/Dark_Matters" ><img src="https://img.buymeacoffee.com/button-api/?text=Ja, ich möchte Danke sagen&emoji=❤️&slug=Dark_Matters&button_colour=5F7FFF&font_colour=ffffff&font_family=Poppins&outline_colour=000000&coffee_colour=FFDD00" alt="Ja, ich möchte Danke sagen"/></a>
+
