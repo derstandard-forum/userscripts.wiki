@@ -33,22 +33,33 @@ Folgende Scripte sind derzeit verfügbar:
   Springe via Schaltflächen direkt von und zu:
 
   * Titel eines Artikels
-  * Forum (Dazu gibt es die Option: ☑️ _In Zukunft automatisch_ [funktioniert derzeit nur im Firefox!].)
-  * Kommentareingabe
+  * Forum¹
+  * Kommentareingabe¹
+
+  ¹ Dazu gibt es die Option: &nbsp; ☐ _Automatisch_ [funktioniert derzeit nur im Firefox!].
 
   Weiters:
 
-  * Entferne den `#posting...`-Anker aus der Seitenadresse, um so von der Anzeige eines Threads zur Anzeige aller Threads zu gelangen.<br />
-    Dazu gibt es die Option: ☑️ _Seite danach aktualisieren_  
+  * Entferne den `#posting...`-Anker aus der Seitenadresse, um dann von der Anzeige eines Threads zur Anzeige aller Threads zu gelangen.
 
+    Dazu gibt es die Optionen, die danach ausgeführt werden:
 
-  ![Bild: Schaltflächen zum Artikel](https://imgur.com/a/EBo3o2Q) (https://imgur.com/a/EBo3o2Q)
-  ![Bild: Schaltflächen zum Forum](https://imgur.com/OffwlXU) (https://imgur.com/OffwlXU)
-  ![Bild: Schaltflächen zur Kommentareingabe](https://imgur.com/M2LusEs) (https://imgur.com/M2LusEs)
- 
-  <!-- img src="https://ibb.co/QWC09Kq" alt="Bild: Zum Forum springen" / -->
+    | &nbsp; ☐ _Seite neu laden_ &nbsp; ☐ _Zur Diskussion_ &nbsp; ☐ _Neuer Kommentar_ &nbsp; ☐ _Nix tun_ |
+    | :- |
 
-  Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollte alles da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
+  * Zeige die Mitteilungen an Dich an.
+
+    Info: Vor oder nach dem Klick scrollen, bis das Kopfzeilen-Popup erscheint. Danach erscheint die Liste mit den Mitteilungen an Dich.
+
+  Screenshots:
+
+   ![Bild: Schaltflächen beim Artikeltitel](https://i.imgur.com/9QQJY57.png)
+
+   ![Bild: Schaltflächen beim Forum](https://i.imgur.com/pxV0oZJ.png)
+
+   ![Bild: Schaltflächen bei der Kommentareingabe](https://i.imgur.com/qcScFaQ.png)
+
+  Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden der Seite zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollte alles da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
 
 * ### _derStandard-Forum - Postings sortieren (POSO)_
 
