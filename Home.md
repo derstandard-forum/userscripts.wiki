@@ -36,7 +36,7 @@ Folgende Scripte sind derzeit verfügbar:
   * Forum¹
   * Kommentareingabe¹
 
-  ¹ Dazu gibt es die Option: &nbsp; ☐ _Automatisch_ [funktioniert derzeit nur im Firefox!].
+    ¹ Dazu gibt es die Option: &nbsp; ☐ _Automatisch_ [funktioniert derzeit nur im Firefox!].
 
   Weiters:
 
@@ -44,7 +44,7 @@ Folgende Scripte sind derzeit verfügbar:
 
     Dazu gibt es die Optionen, die danach ausgeführt werden:
 
-    | &nbsp; ☐ _Seite neu laden_ &nbsp; ☐ _Zur Diskussion_ &nbsp; ☐ _Neuer Kommentar_ &nbsp; ☐ _Nix tun_ |
+    | &nbsp; ◯ _Seite neu laden_ &nbsp; ◯ _Zur Diskussion_ &nbsp; ◯ _Neuer Kommentar_ &nbsp; ◯ _Nix tun_ |
     | :- |
 
   * Zeige die Mitteilungen an Dich an.
