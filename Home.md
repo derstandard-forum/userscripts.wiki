@@ -8,7 +8,7 @@ Möchtest Du Dich erkenntlich zeigen?
 
 Folgende Scripte sind derzeit verfügbar:
 
-* ### [derStandard-Forum - Klappe auf (KLAU)](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.js)
+* ### [derStandard-Forum - Klappe auf (KLAU)](https://raw.githubusercontent.com/derstandard-forum/userscripts/refs/heads/main/ShowAllPagesAndAnswers.user.js)
 
   Zeige in STANDARD-Foren wirklich alle Seiten und Antworten an, ohne manuell auf die entsprechenden Schaltflächen klicken/tippen zu müssen.
   
@@ -18,17 +18,7 @@ Folgende Scripte sind derzeit verfügbar:
 
   Bringt die Sortierung nach _Plus_ / _Minus_ in Foren wieder zurück.
 
-### In Arbeit
-
-  &#9989; Du kannst [an einer Umfrage teilnehmen](https://take.quiz-maker.com/results5787611x372144E0-168#tab-1), was von den folgenden bevorzugt implementiert werden soll. 
-
-* ### _derStandard-Artikel - Be Smart Read Smart (BERE)_
-
-  SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
-  
-  ¹ Sehr Mühsam Alle Redaktions-Trolle
-
-* ### _derStandard-Artikel - Sprungelemente einfügen (SPE)_
+* ### [derStandard-Artikel - Sprungelemente einfügen (SPE)](https://github.com/derstandard-forum/userscripts/raw/refs/heads/main/InsertJumpElements.user.js)
 
   Springe via Schaltflächen direkt von und zu:
 
@@ -60,6 +50,16 @@ Folgende Scripte sind derzeit verfügbar:
    ![Bild: Schaltflächen bei der Kommentareingabe](https://i.imgur.com/qcScFaQ.png)
 
   Falls beim ersten Aufruf einer Seite nicht alle Schaltflächen erscheinen, dauerte das Laden der Seite zu lange. Wenn Du die Seite mit ⭮ oder F5 aktualisierst, sollte alles da sein (da dann die meisten Daten schon im lokalen Browser-Cache liegen).
+
+### In Arbeit
+
+  &#9989; Du kannst [an einer Umfrage teilnehmen](https://take.quiz-maker.com/results5787611x372144E0-168#tab-1), was von den folgenden bevorzugt implementiert werden soll. 
+
+* ### _derStandard-Artikel - Be Smart Read Smart (BERE)_
+
+  SMART¹-Artikel jederzeit lesen. (Den Text jener, ohne viel "Noise" drumherum und ohne Forum, aber doch.)
+  
+  ¹ Sehr Mühsam Alle Redaktions-Trolle
 
 * ### _derStandard-Forum - Postings sortieren (POSO)_
 
