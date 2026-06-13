@@ -87,8 +87,13 @@ Folgende Scripte sind derzeit verfügbar:
 
   2. Einen Userscript-Manager als Extension für den jeweiligen Browser, bevorzugt [Tampermonkey](https://www.tampermonkey.net/#download) – mit diesem wurden alle Scripte getestet.
 
-
 ## Wie komme ich zu einem Script?
+
+* Automatisch
+
+  Einfach auf den Link zu einer Datei mit der Endung `user.js` klicken. Dann sollte der Userscript-Manager mit der Installation starten.
+
+* Manuell
 
   0. Nur im Chrome: In der Toolbar das Puzzleteil (<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Wiki_puzzle_piece_blank.svg/250px-Wiki_puzzle_piece_blank.svg.png" alt="Bild: Puzzleteil" height="16" />) klicken und Tampermonkey anpinnen.
 
