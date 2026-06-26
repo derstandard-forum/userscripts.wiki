@@ -18,6 +18,8 @@ Folgende Scripte sind derzeit verfügbar:
 
   Bringt die Sortierung nach _Plus_ / _Minus_ in Foren wieder zurück.
 
+  ![Bild: Sortieren nach _Plus_ / _Minus_](https://i.imgur.com/bc3zJrS.png)
+
 * ### [derStandard-Artikel - Sprungelemente einfügen (SPE)](https://github.com/derstandard-forum/userscripts/raw/refs/heads/main/InsertJumpElements.user.js)
 
   Springe via Schaltflächen direkt von und zu:
